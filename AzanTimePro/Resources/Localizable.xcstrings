@@ -1,0 +1,126 @@
+{
+  "sourceLanguage" : "en",
+  "strings" : {
+    "Prayer Times" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Namaz Vakitleri" } },
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "أوقات الصلاة" } }
+      }
+    },
+    "Prayers" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Namazlar" } },
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "الصلوات" } }
+      }
+    },
+    "Quran" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Kur'an" } },
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "القرآن" } }
+      }
+    },
+    "Duas" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Dualar" } },
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "الأدعية" } }
+      }
+    },
+    "Tasbih" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Tesbih" } },
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "تسبيح" } }
+      }
+    },
+    "Settings" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Ayarlar" } },
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "الإعدادات" } }
+      }
+    },
+    "Next: %@" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Sonraki: %@" } },
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "التالي: %@" } }
+      }
+    },
+    "Location Required" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Konum Gerekli" } },
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "الموقع مطلوب" } }
+      }
+    },
+    "Calculating prayer times..." : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Namaz vakitleri hesaplanıyor..." } },
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "جاري حساب أوقات الصلاة..." } }
+      }
+    },
+    "Prayer Calculation" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Namaz Hesaplama" } },
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "حساب الصلاة" } }
+      }
+    },
+    "Method" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Yöntem" } },
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "الطريقة" } }
+      }
+    },
+    "Notifications" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Bildirimler" } },
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "الإشعارات" } }
+      }
+    },
+    "Prayer Notifications" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Namaz Bildirimleri" } },
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "إشعارات الصلاة" } }
+      }
+    },
+    "Athan Sound" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Ezan Sesi" } },
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "صوت الأذان" } }
+      }
+    },
+    "Reset & Save" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Sıfırla ve Kaydet" } },
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "إعادة تعيين وحفظ" } }
+      }
+    },
+    "History" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Geçmiş" } },
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "السجل" } }
+      }
+    },
+    "Search surahs" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Sure ara" } },
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "بحث في السور" } }
+      }
+    },
+    "Search duas" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Dua ara" } },
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "بحث في الأدعية" } }
+      }
+    },
+    "About" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Hakkında" } },
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "حول" } }
+      }
+    },
+    "Version" : {
+      "localizations" : {
+        "tr" : { "stringUnit" : { "state" : "translated", "value" : "Sürüm" } },
+        "ar" : { "stringUnit" : { "state" : "translated", "value" : "الإصدار" } }
+      }
+    }
+  },
+  "version" : "1.0"
+}

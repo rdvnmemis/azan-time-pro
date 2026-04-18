@@ -1,0 +1,12 @@
+Place your athan audio file here.
+
+Supported formats: .mp3, .caf, .wav, .aiff
+Recommended filename: athan.mp3
+
+The file will be used for:
+1. Athan notification sound (must be under 30 seconds for iOS notification sounds)
+2. Full athan preview playback in Settings
+
+After adding the file, update the filename references in:
+- AzanTimePro/Services/AudioService.swift (forResource parameter)
+- AzanTimePro/Services/NotificationService.swift (UNNotificationSoundName)
